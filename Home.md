@@ -14,11 +14,11 @@ There are many interpolation methods to provide "easing" to your Tweens. Easing 
 
 ## Common Documentation
 
-* Example Use
-* Setup
-* Creating Tweens
-* Controlling Tweens
-* Tween Easing Options
+* [Example Use](https://github.com/Torque3D-Resources/Twillex/wiki/Example-Use)
+* [Setup](https://github.com/Torque3D-Resources/Twillex/wiki/Setup)
+* [Creating Tweens](https://github.com/Torque3D-Resources/Twillex/wiki/Tween-Creation)
+* [Controlling Tweens](https://github.com/Torque3D-Resources/Twillex/wiki/Tween-Control-Parameters)
+* [Tween Easing Options](https://github.com/Torque3D-Resources/Twillex/wiki/Tween-Easing-Options)
 
 ### Project Admins:
 
