@@ -22,6 +22,6 @@ There are many interpolation methods to provide "easing" to your Tweens. Easing 
 
 ### Project Admins:
 
-* Charles Patterson
+* [Charles Patterson](https://sourceforge.net/u/doodaddy/)
 
 
